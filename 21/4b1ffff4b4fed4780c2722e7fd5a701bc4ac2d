@@ -1,0 +1,14 @@
+src/flag_audio/ops/add_noise.py
+  h_ac9ce7f8b7c0d1 16-18,22,144-145,147,150,153-154,160-163,166-179,195-197,203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "214b1ffff4b4fed4780c2722e7fd5a701bc4ac2d",
+  "prompts": {},
+  "humans": {
+    "h_ac9ce7f8b7c0d1": {
+      "author": "xugh3 <xugh3@chinatelecom.cn>"
+    }
+  }
+}
