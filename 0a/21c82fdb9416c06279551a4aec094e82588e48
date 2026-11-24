@@ -1,0 +1,14 @@
+pyproject.toml
+  h_ac9ce7f8b7c0d1 37-39,48-49,58-62,66-67,72-76,79-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "0a21c82fdb9416c06279551a4aec094e82588e48",
+  "prompts": {},
+  "humans": {
+    "h_ac9ce7f8b7c0d1": {
+      "author": "xugh3 <xugh3@chinatelecom.cn>"
+    }
+  }
+}
