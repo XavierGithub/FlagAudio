@@ -27,6 +27,7 @@ from flag_audio.ops.kaiming_normal_ import kaiming_normal_
 from flag_audio.ops.contrast import contrast
 from flag_audio.ops.psd import psd
 from flag_audio.ops.rtf_evd import rtf_evd
+from flag_audio.ops.vad import vad
 
 __all__ = [
     "DB_to_amplitude",
@@ -44,4 +45,5 @@ __all__ = [
     "contrast",
     "psd",
     "rtf_evd",
+    "vad",
 ]
