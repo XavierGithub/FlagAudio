@@ -96,3 +96,9 @@ ops:
     labels: [torchaudio, audio]
     kind: [Audio]
     stages: [{alpha: '0.1.0'}]
+  - id: vad
+    description: Trim leading silence using voice activity detection.
+    for: [torchaudio.functional.vad]
+    labels: [torchaudio, audio]
+    kind: [Audio]
+    stages: [{alpha: '0.1.0'}]
