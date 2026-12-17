@@ -1,0 +1,26 @@
+tools/run_tests.py
+  s_69fb15dbc6b7fa::t_e404ca7bb97cdd 150
+  s_69fb15dbc6b7fa::t_663679bcd88a14 124-125,129-132,156-157
+  s_69fb15dbc6b7fa::t_1273fdd4ed4546 148-149,151-153
+tools/tests/test_run_tests.py
+  s_69fb15dbc6b7fa::t_92b616ee4db167 40-41
+  s_69fb15dbc6b7fa::t_a67d4e05ed0d7e 62-63
+  s_69fb15dbc6b7fa::t_7d6c64ca9a542c 64-65,68-75
+  s_69fb15dbc6b7fa::t_8f300e889eb4fe 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "fbf5b2774587c416259388bf6033b40bcd0d086d",
+  "prompts": {},
+  "sessions": {
+    "s_69fb15dbc6b7fa": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "abd0592e-097b-438a-8fa7-d12c8d0879c8",
+        "model": "glm-5.3"
+      },
+      "human_author": null
+    }
+  }
+}
